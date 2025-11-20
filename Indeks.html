@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Bila</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .btn-calc {
+            transition: all 0.1s ease-in-out;
+        }
+        .btn-calc:active {
+            transform: scale(0.95);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-pink-100 via-purple-100 to-sky-100 text-gray-700 min-h-screen flex items-center justify-center p-4">
+
+    <div class="w-full max-w-sm bg-white rounded-2xl shadow-2xl p-6 space-y-4">
+        
+        <div>
+            <img id="statusImage" 
+                 src="https://placehold.co/400x100/F9A8D4/7E22CE?text=Kalkulator+Pastel" 
+                 alt="Status Kalkulator"
+                 class="w-full rounded-lg transition-all duration-300 ease-in-out shadow-inner">
+        </div>
+
+        <div class="text-center text-purple-600 font-semibold">
+            <p>Nabila Atmariani | NIM 1710624100</p>
+        </div>
+
+        <div class="bg-pink-50 rounded-lg p-4 shadow-inner">
+            <input type="text" id="display" 
+                   class="w-full bg-transparent text-right text-5xl font-mono text-gray-700 border-0 outline-none p-2" 
+                   readonly 
+                   placeholder="0">
+        </div>
+
+        <div class="grid grid-cols-4 gap-3">
+            
+            <button data-value="C" class="btn-calc text-2xl font-bold bg-pink-300 hover:bg-pink-200 rounded-lg p-5 shadow-md text-white">C</button>
+            <button data-value="DEL" class="btn-calc text-2xl font-bold bg-purple-300 hover:bg-purple-200 rounded-lg p-5 shadow-md text-gray-700">DEL</button>
+            <button data-value="%" class="btn-calc text-2xl font-bold bg-sky-300 hover:bg-sky-200 rounded-lg p-5 shadow-md text-gray-700">%</button>
+            <button data-value="/" class="btn-calc text-2xl font-bold bg-teal-300 hover:bg-teal-200 rounded-lg p-5 shadow-md text-gray-700">/</button>
+
+            <button data-value="7" class="btn-calc text-2xl font-bold bg-pink-200 hover:bg-pink-100 rounded-lg p-5 shadow-md text-gray-700">7</button>
+            <button data-value="8" class="btn-calc text-2xl font-bold bg-purple-200 hover:bg-purple-100 rounded-lg p-5 shadow-md text-gray-700">8</button>
+            <button data-value="9" class="btn-calc text-2xl font-bold bg-sky-200 hover:bg-sky-100 rounded-lg p-5 shadow-md text-gray-700">9</button>
+            <button data-value="*" class="btn-calc text-2xl font-bold bg-teal-200 hover:bg-teal-100 rounded-lg p-5 shadow-md text-gray-700">*</button>
+
+            <button data-value="4" class="btn-calc text-2xl font-bold bg-pink-200 hover:bg-pink-100 rounded-lg p-5 shadow-md text-gray-700">4</button>
+            <button data-value="5" class="btn-calc text-2xl font-bold bg-purple-200 hover:bg-purple-100 rounded-lg p-5 shadow-md text-gray-700">5</button>
+            <button data-value="6" class="btn-calc text-2xl font-bold bg-sky-200 hover:bg-sky-100 rounded-lg p-5 shadow-md text-gray-700">6</button>
+            <button data-value="-" class="btn-calc text-2xl font-bold bg-teal-200 hover:bg-teal-100 rounded-lg p-5 shadow-md text-gray-700">-</button>
+
+            <button data-value="1" class="btn-calc text-2xl font-bold bg-pink-200 hover:bg-pink-100 rounded-lg p-5 shadow-md text-gray-700">1</button>
+            <button data-value="2" class="btn-calc text-2xl font-bold bg-purple-200 hover:bg-purple-100 rounded-lg p-5 shadow-md text-gray-700">2</button>
+            <button data-value="3" class="btn-calc text-2xl font-bold bg-sky-200 hover:bg-sky-100 rounded-lg p-5 shadow-md text-gray-700">3</button>
+            <button data-value="+" class="btn-calc text-2xl font-bold bg-teal-200 hover:bg-teal-100 rounded-lg p-5 shadow-md text-gray-700">+</button>
+
+            <button data-value="0" class="btn-calc col-span-2 text-2xl font-bold bg-pink-200 hover:bg-pink-100 rounded-lg p-5 shadow-md text-gray-700">0</button>
+            <button data-value="." class="btn-calc text-2xl font-bold bg-purple-200 hover:bg-purple-100 rounded-lg p-5 shadow-md text-gray-700">.</button>
+            <button data-value="=" class="btn-calc text-2xl font-bold bg-green-300 hover:bg-green-200 rounded-lg p-5 shadow-md text-gray-700">=</button>
+        </div>
+
+    </div>
+
+    <script src="JS.js"></script>
+</body>
